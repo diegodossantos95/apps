@@ -9,6 +9,7 @@ body:
       label: Which app?
       options:
         - Margin
+        - Zonetape
         - Other (mention in description)
     validations:
       required: true

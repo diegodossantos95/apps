@@ -9,6 +9,7 @@ body:
       label: Which app?
       options:
         - Margin
+        - Zonetape
         - Other (mention in description)
     validations:
       required: true
@@ -21,8 +22,8 @@ body:
   - type: input
     id: device
     attributes:
-      label: Device & iOS version
-      placeholder: "iPhone 15 Pro, iOS 18.5"
+      label: Device & OS version
+      placeholder: "iPhone 15 Pro, iOS 18.5 — or MacBook Air, macOS 26.1"
   - type: textarea
     id: description
     attributes:

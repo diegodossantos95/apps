@@ -15,6 +15,10 @@ apps/
     ├── support.html    # Support page (linked from App Store Connect)
     ├── privacy.html    # Privacy Policy (linked from App Store Connect)
     └── terms.html      # Terms of Use / EULA addendum
+└── zonetape/           # Zonetape (iOS, iPadOS, macOS) — world clock
+    ├── index.html      # About
+    ├── support.html    # Support page (linked from App Store Connect)
+    └── privacy.html    # Privacy Policy (linked from App Store Connect)
 ```
 
 ## Issues = Support
